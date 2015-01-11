@@ -1,4 +1,4 @@
-# Code Quality & Formatting Guide
+
 Written by @the-killer-rabbit. He deserves ice cream.
 
 
